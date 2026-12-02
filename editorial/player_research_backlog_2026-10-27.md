@@ -273,3 +273,9 @@
 
 - [7/4本国公式試合記事](https://stvv.com/nl/nieuws/wedstrijdverslag/wedstrijdverslag-zepperen-brustem-stvv)から、現行日本公式掲載15選手の前後半出場と9選手の具体的局面を[選手別台帳](./player_roster_verified_2026-10-28.md)へ追加。特にベナシュールの65分得点、ディウフのプレス、松澤・新川の得点、ランボットの右SB起用を記録。親善試合・文章根拠であり直近公式戦や映像検証とは区別。
 - [日本公式名簿](https://stvv.jp/team-member/)掲載27人を再照合。[ゲンク戦本国公式ハイライト](https://stvv.com/nl/nieuws/wedstrijdverslag/highlights-i-stvv-genk-i-3-3)の11/30公開を確認、映像未検証。確認日2026-12-01 JST。全選手完成条件未達、未審査台帳は投稿不可、品質ゲート・本番経路は変更なし。
+
+
+## 2026-12-02 代表活動の追加照合
+
+- [11/20本国公式代表活動報告](https://stvv.com/nl/nieuws/artikel/terugblik-op-de-interlands-van-onze-internationale-kanaries)からムブク、ムスリウ、バジュダル、石渡、新川の代表戦記録を[選手別台帳](./player_roster_verified_2026-10-28.md)に追加。ムブクの先制点アシスト、新川の米国戦・コロンビア戦の先制点を具体的根拠として記録。確認日2026-12-02 JST。連盟試合表・映像未照合。小久保の控え記録は既存項目。
+- [日本公式名簿](https://stvv.jp/team-member/)掲載27人を再照合。登録資格とは区別。全員の詳細属性、直近クラブ公式戦出場分、映像根拠、強み・改善点は未完成。既存品質ゲート・本番経路は変更せず、未審査台帳は投稿不可。
