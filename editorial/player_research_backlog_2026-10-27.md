@@ -279,3 +279,9 @@
 
 - [11/20本国公式代表活動報告](https://stvv.com/nl/nieuws/artikel/terugblik-op-de-interlands-van-onze-internationale-kanaries)からムブク、ムスリウ、バジュダル、石渡、新川の代表戦記録を[選手別台帳](./player_roster_verified_2026-10-28.md)に追加。ムブクの先制点アシスト、新川の米国戦・コロンビア戦の先制点を具体的根拠として記録。確認日2026-12-02 JST。連盟試合表・映像未照合。小久保の控え記録は既存項目。
 - [日本公式名簿](https://stvv.jp/team-member/)掲載27人を再照合。登録資格とは区別。全員の詳細属性、直近クラブ公式戦出場分、映像根拠、強み・改善点は未完成。既存品質ゲート・本番経路は変更せず、未審査台帳は投稿不可。
+
+
+## 2026-12-03 契約・直近試合対象の追加照合
+
+- [選手別台帳](./player_roster_verified_2026-10-28.md)に小久保の11/23契約延長、ベンフィカトップチーム出場なしという公式記述を追加。契約満了日未確認。出典：https://stvv.com/nl/nieuws/artikel/leo-kokubo-tekent-nieuw-contract-bij-stvv 。確認日2026-12-03 JST。
+- 日本公式掲載27人を再照合。本国公式試合一覧 https://stvv.com/nl/wedstrijden?timeframe=past で直近5試合の現地日付とハイドゥク0–2 STVVのホーム／アウェー順を確認。個人出場時間・映像・全員の詳細属性は未完成。既存品質ゲート・本番経路は変更せず、未審査台帳は投稿不可。
