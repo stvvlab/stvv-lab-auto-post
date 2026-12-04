@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-12-04T11:15:07.015787+09:00",
+  "slot": "compare",
+  "date_jst": "2026-12-04",
+  "scheduled_at": "2026-12-04T10:30:00+09:00",
+  "start_delay_seconds": 2707,
+  "schedule_delay_diagnostic": "schedule_to_delivery_delay_unattributed",
+  "run_id": "47250086336",
+  "workflow_url": "https://github.com/stvvlab/stvv-lab-auto-post/actions/runs/47250086336",
+  "commit": "528839024af0d9184007a613398db248e264579f",
+  "manual_dispatch_performed": false,
+  "status": "skipped_no_verified_content",
+  "x_display_verified": false,
+  "delivery_mode": "shareNow",
+  "queue_before": {
+    "ready_cards": 1,
+    "eligible_now_cards": 0,
+    "blocked_by_reason": {
+      "fixed_publish_due_missed": 1
+    },
+    "candidates": [
+      {
+        "source_url": "https://stvv.com/nl/nieuws/artikel/de-week-van-de-waarheid",
+        "asset_path": null,
+        "slots": [
+          "news"
+        ],
+        "selection_block": "fixed_publish_due_missed"
+      }
+    ],
+    "note": "Selection diagnosis for the current slot only, not future reservations. Official body and public image bytes are checked by the publisher before sending."
+  },
+  "finished_at": "2026-12-04T11:15:07.363770+09:00",
+  "new_publications": [],
+  "pending_key": null,
+  "delivery_state": "no_new_buffer_acceptance_recorded",
+  "actions_timing": {
+    "status": "ok",
+    "workflow_created_at": "2026-12-04T02:14:55Z",
+    "workflow_started_at": "2026-12-04T02:14:55Z",
+    "job_created_at": "2026-12-04T02:14:56Z",
+    "job_started_at": "2026-12-04T02:14:58Z",
+    "cron_to_workflow_creation_seconds": 2695,
+    "workflow_creation_to_job_creation_seconds": 1,
+    "workflow_creation_to_job_start_seconds": 3,
+    "job_queue_seconds": 2,
+    "job_start_to_delivery_start_seconds": 9,
+    "note": "Timing segments are observations, not proof of GitHub's internal delay cause.",
+    "largest_known_stage": "workflow_created_late",
+    "largest_known_stage_seconds": 2695
+  }
+}
