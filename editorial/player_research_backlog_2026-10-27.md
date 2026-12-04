@@ -285,3 +285,8 @@
 
 - [選手別台帳](./player_roster_verified_2026-10-28.md)に小久保の11/23契約延長、ベンフィカトップチーム出場なしという公式記述を追加。契約満了日未確認。出典：https://stvv.com/nl/nieuws/artikel/leo-kokubo-tekent-nieuw-contract-bij-stvv 。確認日2026-12-03 JST。
 - 日本公式掲載27人を再照合。本国公式試合一覧 https://stvv.com/nl/wedstrijden?timeframe=past で直近5試合の現地日付とハイドゥク0–2 STVVのホーム／アウェー順を確認。個人出場時間・映像・全員の詳細属性は未完成。既存品質ゲート・本番経路は変更せず、未審査台帳は投稿不可。
+
+
+## 2026-12-04 公式体格補完
+
+- [選手別台帳](./player_roster_verified_2026-10-28.md)にンゴイの身長188cmを追加。出典：https://stvv.jp/team-member/yanis-ngoy/ 。確認日2026-12-04 JST。体重未掲載。日本公式掲載27人を再照合。登録資格とは区別。全員の詳細属性・直近出場分・映像根拠は未完成。品質ゲート・本番経路は変更せず、未審査台帳は投稿不可。
