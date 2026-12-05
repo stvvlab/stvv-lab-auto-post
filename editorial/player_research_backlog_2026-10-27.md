@@ -290,3 +290,9 @@
 ## 2026-12-04 公式体格補完
 
 - [選手別台帳](./player_roster_verified_2026-10-28.md)にンゴイの身長188cmを追加。出典：https://stvv.jp/team-member/yanis-ngoy/ 。確認日2026-12-04 JST。体重未掲載。日本公式掲載27人を再照合。登録資格とは区別。全員の詳細属性・直近出場分・映像根拠は未完成。品質ゲート・本番経路は変更せず、未審査台帳は投稿不可。
+
+
+## 2026-12-05 UEFA大会登録名簿の独立照合
+
+- [選手別台帳](./player_roster_verified_2026-10-28.md)へUEFA Conference League大会名簿31人と日本公式27人の差分（共通25人、日本公式のみ2人、UEFAのみList Bの6人）、大会別ポジション・国籍表記差を追記。出典：https://ar.uefa.com/uefaconferenceleague/clubs/52883--sint-truidense/squad/ 、https://www.uefa.com/nationalassociations/teams/52883--sint-truidense/squad/ 。確認日2026-12-05 JST。大会名簿の集計は第3節時点の表示で、最新国内登録資格とは区別。
+- 日本公式掲載27人を再照合。追加6人は大会登録候補として調査対象に含める。国内登録原本、全員の詳細属性・出場時間・映像根拠は未完成。品質ゲート・本番経路は変更せず、未審査台帳は投稿不可。
