@@ -655,3 +655,12 @@
 
 確認日2026-12-04 JST。GK35 ヤニス・ンゴイの身長188cmを日本公式個別プロフィールで確認。体重・前所属欄は未掲載（既存の本国公式リール経歴は維持）。出典：https://stvv.jp/team-member/yanis-ngoy/ 。検証区分：公式掲載身長確認済、利き足・代表実出場・直近公式戦出場時間・映像評価は未確認。期待する観察点（仮説）：クロス対応と配球判断。体格から能力を断定しない。
 日本公式掲載名簿 https://stvv.jp/team-member/ は27人（GK4/DF8/MF10/FW5）。登録資格とは区別。全員の詳細属性・映像根拠・強みと改善点は未完成。投稿投入不可。
+
+
+## 2026-12-05 UEFA大会登録名簿の独立照合
+
+確認日2026-12-05 JST。日本公式掲載27人（GK4/DF8/MF10/FW5）を https://stvv.jp/team-member/ で再照合。UEFA Conference League 2026/27大会名簿 https://ar.uefa.com/uefaconferenceleague/clubs/52883--sint-truidense/squad/ の取得表示（第3節までの出場集計）では31人、うちList B 7人、その他24人。日本公式との共通25人、日本公式のみ2人（Abu Rasen、Lambotte）、UEFAのみ6人（Bryan Dignef 51 GK、Rune Verheyden 39 DF、Arthur Alexis 37 MF、Jay-David Mbalanda 32 FW、Matice Vandegaer 40 FW、Moustafa Camara 42 FW）。全6人はList B表示。ンゴイ35もList B。これらは大会登録候補として別管理し、国内トップチーム登録・現在の稼働を断定しない。
+
+UEFA大会区分はヴァンウェセマールDF、ムヤ・セヴァウイ・松澤FW（日本公式ではMF）。詳細な主副位置は未確定。UEFA国内大会表示 https://www.uefa.com/nationalassociations/teams/52883--sint-truidense/squad/ ではシサコUGA、ベナシュールMAR、セヴァウイMAR、Conference League表示ではそれぞれFRA、BEL、BEL。大会別表記差として保存し、国籍や代表実出場を単一値に上書きしない。国内表示には背番号4のMbe Sohと高井が併記され、ランボットも掲載されるため、現行国内登録の確定にはリーグ登録原本が必要。
+
+大会名簿の出場集計は第3節時点の表示であり最新累計ではない。映像・利き足・詳細役割・直近出場時間・強みと改善点は未完成。投稿投入不可。
