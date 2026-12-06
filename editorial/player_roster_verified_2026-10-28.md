@@ -664,3 +664,9 @@
 UEFA大会区分はヴァンウェセマールDF、ムヤ・セヴァウイ・松澤FW（日本公式ではMF）。詳細な主副位置は未確定。UEFA国内大会表示 https://www.uefa.com/nationalassociations/teams/52883--sint-truidense/squad/ ではシサコUGA、ベナシュールMAR、セヴァウイMAR、Conference League表示ではそれぞれFRA、BEL、BEL。大会別表記差として保存し、国籍や代表実出場を単一値に上書きしない。国内表示には背番号4のMbe Sohと高井が併記され、ランボットも掲載されるため、現行国内登録の確定にはリーグ登録原本が必要。
 
 大会名簿の出場集計は第3節時点の表示であり最新累計ではない。映像・利き足・詳細役割・直近出場時間・強みと改善点は未完成。投稿投入不可。
+
+
+## 2026-12-06 所属履歴の会計年度による独立照合
+
+確認日2026-12-06 JST。2026-12-01本国公式年次総会報告 https://stvv.com/nl/nieuws/artikel/stvv-groeit-15-in-succesjaar によれば、松澤・新川・ディウフ・ピュペ・ソエル・ソエルの獲得は2025-26会計年度の選手投資に含まれ、ムヤ・バジュダル・荒木・石渡の加入とMbe Sohの退団は2026-06-30後の取引として次年度計上。個別移籍金・登録日・契約条件はこの記事から確定しない。Mbe Sohの退団は前日のUEFA国内表示に残る同選手を現行登録とみなさない追加根拠。公式会計報告確認済、登録原本未確認。
+日本公式 https://stvv.jp/team-member/ は27人（GK4/DF8/MF10/FW5）を再照合。12/5シャルルロワとのカップ戦は https://stvv.com/nl/nieuws/artikel/update-charleroi-stvv で大会区分を確認したが、https://stvv.com/nl/wedstrijden?timeframe=past の取得表示には結果・レポートなし。出場記録は未確定とし追加しない。映像・詳細属性・強みと改善点は未完成。投稿投入不可。
