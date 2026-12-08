@@ -690,3 +690,15 @@ UEFA大会区分はヴァンウェセマールDF、ムヤ・セヴァウイ・�
 公式記事の得点一覧はムブク15分、本文は90分で矛盾し、62分投入記載とも15分は整合しない。得点者は一致するが正確な時刻は保留。相手先制も一覧29分・本文30分。前回リーグ対戦は今回本文3–3、11/22公式記事2–2で不一致。既存リーグ記録を上書きしない。ハイライトは準備中。日本公式試合日程ページ https://stvv.jp/game/2026-2027/ は当該結果未反映の取得表示。
 
 日本公式掲載名簿 https://stvv.jp/team-member/ は27人（GK4/DF8/MF10/FW5）を再照合。登録資格とは区別。国内登録原本、全員の詳細属性、直近公式戦の正確な出場時間、映像に基づく強み・改善点は未完成。投稿投入不可。
+
+
+## 2026-12-08 本国トップチーム掲載名簿と若手の所属・役割照合
+
+確認日2026-12-08 JST。日本公式 https://stvv.jp/team-member/ は27人（GK4/DF8/MF10/FW5）。本国公式 Eerste Elftal https://stvv.com/nl/teams は29人（GK4/DF9/MF7/FW9）。共通27人、本国のみJay-David Mbalanda（FW32）、Rune Verheyden（DF39）。ンゴイは本国30、日本35、UEFA35。新川は本国MF、日本FW。ムヤ・セヴァウイ・松澤は本国FW、日本MF、ヴァンウェセマールは本国DF、日本MF。掲載差であり正式登録・背番号変更を確定しない。
+
+- Mbalanda：2026-09-04本国公式 https://stvv.com/nl/nieuws/artikel/stvv-verhuurt-jay-david-mbalanda-aan-olympic-charleroi により2026-27はOlympic Charleroiへ期限付き移籍。前回貸出時7試合1得点1アシスト、STVVトップチーム6試合は発表時点の記録。現行本国掲載・UEFA List Bと貸出発表を併記し、現在の稼働・登録資格は未確定。2025-01-11初プロ契約記事 https://stvv.com/nl/nieuws/artikel/jay-david-mbalanda-tekent-eerste-profovereenkomst はU23でWB、トップでサイドアタッカー、Gent戦デビューとAnderlecht・Charleroi戦途中出場を記載。利き足・国籍・代表実出場は未確認。クラブのドリブル評価は独立評価ではない。
+- Verheyden：2026-08-04本国公式 https://stvv.com/nl/nieuws/artikel/eerste-profcontract-voor-rune-verheyden は左SB、2023年からSTVV、前所属育成クラブSMS Lubbeek、複数年初プロ契約を記載。主副序列・利き足は未確認。
+- 2026-07-15 Patro親善試合 https://stvv.com/nl/nieuws/wedstrijdverslag/wedstrijdverslag-patro-stvvv2 ：両名46分投入、Verheydenは64分にサイドを前進しクロス、Mbalandaは65分にVandegaerの得点を供給。Vandegaerも46分投入、65分にエリア際から得点。期待する観察課題（仮説）：Verheydenの前進とクロス精度、Mbalandaの突破後の供給、Vandegaerのフィニッシュ再現性。親善試合の文章根拠であり映像・直近公式戦・恒常的な強みや改善点の確定ではない。
+- 本国公式試合一覧 https://stvv.com/nl/wedstrijden?timeframe=past で12/5シャルルロワ2–1 STVVを確認、12/7公開ハイライト https://stvv.com/nl/nieuws/wedstrijdverslag/game-report-highlights-i-charleroi-stvv を確認。映像未視聴。直近5試合対象は12/5、11/29、11/26、11/21、11/8（現地日付）。
+
+国内登録原本、全員の詳細属性・出場時間・映像根拠・強みと改善点は未完成。投稿投入不可。
