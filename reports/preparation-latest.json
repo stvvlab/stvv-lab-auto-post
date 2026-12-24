@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T19:49:06.495672+09:00",
+  "checked_at": "2026-12-24T23:13:54.000245+09:00",
   "status": "candidates_need_review",
   "source_checks": [
     {
@@ -29,6 +29,53 @@
     }
   ],
   "unapproved_draft_suggestions": [],
+  "growth_strategy": {
+    "version": "2026-12-24-v1",
+    "reference": "https://github.com/xai-org/x-algorithm",
+    "guidance": [
+      "冒頭で選手・対戦相手・見どころを明示し、読み進める理由を作る。",
+      "公式の事実に、確認できた独自の戦術的な視点や比較を加える。推測は区別する。",
+      "読者にとって有益な問いや共有したくなる図を選ぶ。無関係な反応要求は避ける。",
+      "本文と画像は同じ主題。スマホで読める戦術図・比較図を使い、人物・顔・ユニフォームは使わない。",
+      "フォローする理由は継続した有益な情報。重複や定型のあおり、無差別返信は避ける。"
+    ],
+    "candidate_count": 1,
+    "metrics": {
+      "enabled": true,
+      "eligible_recent_posts": 0,
+      "window_days": 21,
+      "measurement_age_hours": [
+        48,
+        96
+      ],
+      "metric_coverage": {
+        "impressions": 0,
+        "reactions": 0,
+        "comments": 0,
+        "reposts": 0,
+        "clicks": 0,
+        "profileVisits": 0,
+        "follows": 0,
+        "dwellTime": 0
+      },
+      "optimization_metric": null,
+      "cohorts": {},
+      "note": "投稿ごとの実測値のみ。不明は欠損扱い。反応・クリックをフォロー数や閲覧時間と見なさない。"
+    },
+    "prioritized_sources": [
+      {
+        "source_url": "https://stvv.jp/news/game/20261218_1-2/",
+        "official_heading": "リーグフェーズ初の黒星も、5位でラウンド16へのストレート進出が決定！【UEFAカンファレンスリーグ リーグフェーズ第6節 FCルガーノ戦】",
+        "body_verified_for_research": true,
+        "recent_heading_similarity": 0.107,
+        "next_step": "原文を確認し、試合の見どころ・独自の根拠・図の価値を検討",
+        "approved": false
+      }
+    ],
+    "approval_required": true,
+    "auto_publish": false,
+    "note": "評価はSTVV LAB独自の目安。公式Xの配点・予測値ではない。"
+  },
   "candidates": [
     {
       "source_url": "https://stvv.jp/news/game/20261218_1-2/",
