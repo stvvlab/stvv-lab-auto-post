@@ -120,7 +120,9 @@ def plan(history, now):
             continue
         # Reuse the publisher's exact reviewed caption and strict fact policy.
         # Freshness is evaluated at publication time, not preparation time.
-        for text, source in prepared_candidates(slot, due):
+        from growth_strategy import ranked_candidates
+        for text, source, growth in ranked_candidates(
+                prepared_candidates(slot, due), slot, history, due):
             message = text + HASHTAGS
             problems = set(audit({'type': 'news', 'text': message,
                                   'source_url': source}, max_length=270)) & CRITICAL
@@ -146,6 +148,7 @@ def plan(history, now):
                 'due_jst': due.isoformat(),
                 'due_utc': due.astimezone(timezone.utc).isoformat().replace('+00:00', 'Z'),
                 'buffer_mode': 'customScheduled',
+                'growth_priority': growth,
                 'asset_and_official_body_recheck_required': True})
             return report  # At most one proposal, never fill empty slots.
     return report

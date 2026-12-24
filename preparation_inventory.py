@@ -76,8 +76,10 @@ def build_inventory(history, manifest, now, session=SESSION, max_bodies=3):
     else:
         status = 'no_unposted_candidate_in_scanned_lists'
     from editorial_draft_suggestions import suggestions
+    from growth_strategy import preparation_report
     return {'checked_at': now.isoformat(), 'status': status, 'source_checks': checks,
             'unapproved_draft_suggestions': suggestions({'candidates': candidates}),
+            'growth_strategy': preparation_report(history, now, candidates),
             'candidates': candidates, 'skipped': skipped,
             'ready_cards': sum(c.get('reviewed') is True and c.get('status') == 'ready'
                                for c in manifest.get('cards', [])),

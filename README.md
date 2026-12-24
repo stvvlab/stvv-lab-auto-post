@@ -75,5 +75,6 @@ python -m unittest discover -s tests -v
 - [補足リプの制約](docs/supplemental-replies.md)
 - [データベース同期](docs/database-sync.md)
 - [自動フィードバック](docs/auto-feedback.md)
+- [X公開コードを参考にした投稿優先度・成長計測](docs/growth-strategy.md)
 
 有料画像APIへは切り替えません。送信結果不明時はpendingを保持し、再送しません。Bufferの`scheduled`・`sent`と、Xの本文・画像の実表示確認は別の段階です。GitHub Actionsのテスト成功だけで公開成功とは判断しません。既存予約を無断で削除・変更・再送しません。

@@ -1039,10 +1039,15 @@ def main():
 
     from prepared_media import prepared_candidates
     try:
-        for candidate, candidate_source in prepared_candidates(slot, now):
+        from growth_strategy import ranked_candidates
+        for candidate, candidate_source, growth in ranked_candidates(
+                prepared_candidates(slot, now), slot, history, now):
             if (x_length(candidate + HASHTAGS) <= 270
                     and not duplicate_reason(history, candidate, candidate_source, now)):
                 message, source, news_url = candidate, candidate_source, candidate_source
+                if growth is not None:
+                    log(f"STVV LAB投稿優先度（独自指標）: {growth['score']}/100; "
+                        f"review={growth['review_status']}; metrics={growth['measurement_basis']}")
                 break
     except (OSError, ValueError, KeyError, TypeError) as error:
         log(f'確認済みAI画像の候補取得不可: {error}')
