@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-25T23:10:31.785471+09:00",
-  "status": "candidates_need_review",
+  "checked_at": "2026-12-26T01:04:24.759104+09:00",
+  "status": "no_unposted_candidate_in_scanned_lists",
   "source_checks": [
     {
       "url": "https://stvv.jp/news/2026/",
       "status": "ok",
-      "eligible_items": 1
+      "eligible_items": 0
     },
     {
       "url": "https://stvv.jp/news/game/2026/",
       "status": "ok",
-      "eligible_items": 1
+      "eligible_items": 0
     },
     {
       "url": "https://stvv.jp/news/team/2026/",
@@ -39,7 +39,7 @@
       "本文と画像は同じ主題。スマホで読める戦術図・比較図を使い、人物・顔・ユニフォームは使わない。",
       "フォローする理由は継続した有益な情報。重複や定型のあおり、無差別返信は避ける。"
     ],
-    "candidate_count": 1,
+    "candidate_count": 0,
     "metrics": {
       "enabled": true,
       "eligible_recent_posts": 0,
@@ -62,38 +62,12 @@
       "cohorts": {},
       "note": "投稿ごとの実測値のみ。不明は欠損扱い。反応・クリックをフォロー数や閲覧時間と見なさない。"
     },
-    "prioritized_sources": [
-      {
-        "source_url": "https://stvv.jp/news/game/20261218_1-2/",
-        "official_heading": "リーグフェーズ初の黒星も、5位でラウンド16へのストレート進出が決定！【UEFAカンファレンスリーグ リーグフェーズ第6節 FCルガーノ戦】",
-        "body_verified_for_research": true,
-        "recent_heading_similarity": 0.107,
-        "next_step": "原文を確認し、試合の見どころ・独自の根拠・図の価値を検討",
-        "approved": false
-      }
-    ],
+    "prioritized_sources": [],
     "approval_required": true,
     "auto_publish": false,
     "note": "評価はSTVV LAB独自の目安。公式Xの配点・予測値ではない。"
   },
-  "candidates": [
-    {
-      "source_url": "https://stvv.jp/news/game/20261218_1-2/",
-      "date_jst": "2026-12-18",
-      "official_heading": "リーグフェーズ初の黒星も、5位でラウンド16へのストレート進出が決定！【UEFAカンファレンスリーグ リーグフェーズ第6節 FCルガーノ戦】",
-      "status": "needs_editorial_review",
-      "reviewed": false,
-      "remaining": [
-        "verify facts and novelty from body",
-        "write concise sourced caption",
-        "built-in imagegen",
-        "visual review",
-        "register reviewed asset"
-      ],
-      "source_body": "@Belga\nUEFAカンファレンスリーグ リーグフェーズ第6節 FCルガーノ(スイス)戦（A）\n12月18日（金）5時00分\n結果：2-0\n得点：\nFCルガーノ：パパドプロス（23分）、オウンゴール（28分）\nSTVV：\n出場日本人選手：畑大雅、高井幸大​​、石渡ネルソン、小久保玲央ブライアン、松澤海斗、荒木遼太郎、新川志音\n【先発】\nGK/小久保\nDF/畑、ムスリウ、高井、ヴァンウェセマール（59分 ピュぺ）\nMF/メルラン（88分 ヴァンデガー）、新川（72分 荒木 ）、石渡\nFW/ムヤ（59分 ムブク）、バジュダル（59分 松澤）、セヴァウイ\nハイライト\n※Coming Soon\nトピック\n◆\n前節から中3日で迎えたUEFAカンファレンスリーグ リーグフェーズ第6節。引き分け以上で決勝トーナメント進出が決まる重要な一戦の相手は、カンファレンスリーグで7位につけ、スイスリーグでも首位を走るFCルガーノ。アウェイゲームにもかかわらず、約900人のサポーターが現地に駆けつけた。\n◆スターティングメンバーは前節から4人を変更。重要な一戦に、5人の日本人選手がスタメンに名を連ねた。\n@Belga\n◆\nシント＝トロイデン（STVV）は立ち上がりから積極的にプレッシャーをかけ、敵陣でボールを奪う場面を何度も作った。試合の主導権を握るものの、決定的なチャンスにはつながらず。3分と14分にはセヴァウイがミドルシュートを放ったが、いずれも得点には至らなかった。20分にはバジュダルがロングボールから抜け出しかけたものの、ルガーノのDFに阻まれた。\n@Belga\n◆\n試合の流れに反して、24分に失点を喫する。パパドプロスのシュートが石渡の背中に当たり、GK小久保の頭上を越えてゴールに吸い込まれた。さらに29分にもルガーノに追加点を許す。その後はルガーノに主導権を握られ、STVVは相手の攻撃に苦しむ展開に。前半を2-0で折り返した。\n@Belga\n◆\n後半開始直後から、一挙に3人を交代。ピュぺ、松澤、ムブクの投入で流れを引き寄せたSTVVは、反撃に転じる。66分には松澤に絶好のチャンスが訪れるも、至近距離からのシュートはクロスバーの上へ。その後もチャンスを作るが、ゴールを奪えず。\n@Belga\n◆\n70分にはピュぺのパスから松澤がニアサイドを狙うも、シュートはわずかに枠外。77分にはメルランがFKでゴールを狙い、80分にも松澤がシュートを放つなど、STVVは終盤まで反撃を続けた。ルガーノを押し込む時間帯が続いたものの、最後までゴールをこじ開けることはできなかった。\n@Belga\n◆\n最後まで反撃を続けたSTVVだったが、得点には至らず、2-0で試合終了。リーグフェーズ初の黒星を喫したものの、最終順位は5位。カンファレンスリーグのラウンド16へのストレート進出を決めた。\nNEXT MATCH\n◆ベルギーリーグ第15節 コルトレイク戦（H）\n12月21日(月) 00時00分キックオフ\n配信：DAZN　放送：BS10",
-      "body_sha256": "598ae1b2cd30a4aa0b5925fcfebffffedd1481647057f320c04422f652920c1d"
-    }
-  ],
+  "candidates": [],
   "skipped": [],
   "ready_cards": 1,
   "pending_posts": 0,
